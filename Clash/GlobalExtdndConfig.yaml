@@ -110,6 +110,7 @@ proxy-groups:
     interval: 300
     max-failed-times: 5
     include-all: true
+    exclude-filter: "：|:"
 rule-providers:
   reject:
     type: http
